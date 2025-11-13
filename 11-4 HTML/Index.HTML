@@ -1,0 +1,108 @@
+  <!DOCTYPE html>
+  <html>
+  <head>
+    <title>Warframe Hub - Home</title>
+    <style>
+      h1, h2, h3, p {
+        margin-left: 20px;
+        margin-right: 20px;
+      }
+      div {
+    padding: 25px 20px 15px 100px;
+    background-color: #555;
+    border-radius: 25px;
+      }
+      .button1 {
+  background-color: #363636;
+  color: #363636;
+  border: 2px solid #363636;
+  }
+
+      .button1:hover {
+  background-color: #363636;
+  color: white;
+  }
+    body {
+    animation: fadeIn 1.5s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body style="background-color:#363636; color:white; font-family:Arial;">
+    <nav style="background-color:#555; padding:14px; text-align:center;">
+      <a href="index.html" style="color:white; margin:0 15px;">Home</a>
+      <a href="lore.html" style="color:white; margin:0 15px;">Lore</a>
+      <a href="warframes.html" style="color:white; margin:0 15px;">Warframes</a>
+      <a href="Support.HTML" style="color:white; margin:0 15px;">Support</a>
+      <a href="Boo.html" style="color:#555; position: absolute; right: 20px;">Boo!</a>
+    </nav>
+
+    <h1 style="text-align: center;">
+      <img src="Media/warframe logo.png" alt="Warframe Logo" width="400">
+    </h1>
+    <h1 style="text-align: center;">Welcome to Warframe Hub
+      <br>
+          This Website is a professional fan-made hub for the game Warframe.
+    </h1>
+
+    <h2 style="text-align: center;">
+      Your source for <b>Warframe Lore, Warframes, and Support.</b>
+    </h2>
+    <br>
+    <h3 style="text-align: center;"><div>
+      Explore the universe of Warframe through our resources. Dive into the lore, master the game with our guides, and discover the best Warframe builds to enhance your gameplay experience.<b> Happy gaming!</b>
+    </div>
+    </h3>
+    <br>
+    <div style="font-size: 20px;"><p style="text-align: center;">
+      Warframe is a game developed by Digital Extremes in March 2013 that combines fast-paced action with deep lore and complex mechanics. Whether you're a new player or a seasoned veteran, our hub is designed to help you navigate the vast world of Warframe.
+    </p></div>
+
+    <button class="button button1" style="display: block; margin: 20px auto;" onclick="playAudio()">Boo!</button>
+
+    <audio id="inviteAudio">
+      <source src="Media/invite.mp3" type="audio/mpeg">
+       Your browser does not support the audio element.
+    </audio>
+
+    <button class="button button1" style="display: block; margin: 20px auto;" onclick="changeText()">Boo!</button>
+      <p id="message">Boo!</p>
+
+      <script>
+        function changeText() {
+          document.getElementById("message").textContent = "Ahhh!";
+        }
+      </script>
+  <script>
+  // Play audio function
+  function playAudio() {
+    var audio = document.getElementById("inviteAudio");
+    audio.play();
+  }
+
+  // Fade-out effect on link click yes I use AI for this
+    document.querySelectorAll("nav a").forEach(link => {
+        link.addEventListener("click", function(e) {
+          e.preventDefault();
+            document.body.style.transition = "opacity 0.5s ease";
+            document.body.style.opacity = 0;
+            setTimeout(() => {
+          window.location.href = this.href;
+         }, 500);
+        });
+      });
+    </script>
+    <footer>
+      <p>&copy; 2025 Warframe Hub. All Rights Reserved.</p>
+      <p><a href="Support.HTML">Support</a></p>
+    </footer>
+
+  </body>
+</html>
+
+

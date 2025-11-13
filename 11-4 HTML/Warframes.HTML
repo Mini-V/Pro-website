@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Warframe Hub - Warframes</title>
+  <style>
+    h1, h2, h3, p {
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+    div {
+  padding: 25px 20px 15px 100px;
+  background-color: #555;
+  border-radius: 25px;
+    }
+        body {
+    animation: fadeIn 1.5s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  </style>
+</head>
+<body style="background-color:#363636; color:white; font-family:Arial;">
+  <nav style="background-color:#555; padding:14px; text-align:center;">
+    <a href="index.html" style="color:white; margin:0 15px;">Home</a>
+    <a href="lore.html" style="color:white; margin:0 15px;">Lore</a>
+    <a href="warframes.html" style="color:white; margin:0 15px;">Warframes</a>
+    <a href="Support.HTML" style="color:white; margin:0 15px;">Support</a>
+  </nav>
+
+  <h1 style="text-align: center;">Welcome to "Warframes" Page</h1>
+  <div style="text-align: center; font-size: 20px;"><p>
+    Your source for Warframes.
+  <br>
+  <img src="Media/frame.png" alt="Photo of different warframes" width="400" style="display: block; margin-left: auto; margin-right: auto;">
+  <br>
+  There are many warframes to choose from, each with unique abilities and playstyles. Some popular warframes include Excalibur, Mag, Rhino, and Nova. Players can customize their warframes with different attachments to suit their preferred combat style.
+  </div></p>
+  <h1 style="text-align: center;">Different Warframes can be used for different things.</h1>
+
+  <div style="text-align: center; font-size: 20px;"><p>
+    There are farming frames which are used to farm resources, damage frames which are used to deal high amounts of damage, and support frames which are used to help teammates.
+  </div></p>
+  <div style="text-align: center; font-size: 20px;"><p>
+    Some players like to play as stealthy warframes, while others prefer tanky warframes that can take a lot of damage. Ultimately, the choice of warframe comes down to personal preference and playstyle. 
+  </div></p>
+  <script>
+  // Fade-out effect on link click yes i use ai for this
+    document.querySelectorAll("nav a").forEach(link => {
+        link.addEventListener("click", function(e) {
+          e.preventDefault();
+            document.body.style.transition = "opacity 0.5s ease";
+            document.body.style.opacity = 0;
+            setTimeout(() => {
+          window.location.href = this.href;
+         }, 500);
+        });
+      });
+    </script>
+    <footer>
+      <p>&copy; 2025 Warframe Hub. All Rights Reserved.</p>
+      <p><a href="Support.HTML">Support</a></p>
+    </footer>
+</body>
+</html>

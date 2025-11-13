@@ -1,0 +1,71 @@
+  <!DOCTYPE html>
+  <html>
+  <head>
+    <title>Warframe Hub - Boo</title>
+    <style>
+      h1, h2, h3, p {
+        margin-left: 20px;
+        margin-right: 20px;
+      }
+      div {
+    padding: 25px 20px 15px 100px;
+    background-color: #555;
+    border-radius: 25px;
+      }
+      .button1 {
+  background-color: #363636;
+  color: #363636;
+  border: 2px solid #363636;
+  }
+
+      .button1:hover {
+  background-color: #363636;
+  color: white;
+  }
+      body {
+    animation: fadeIn 1.5s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+    </style>
+  </head>
+  <body style="background-color:#363636; color:white; font-family:Arial;">
+    <nav style="background-color:#555; padding:14px; text-align:center;">
+      <a href="index.html" style="color:white; margin:0 15px;">Home</a>
+      <a href="lore.html" style="color:white; margin:0 15px;">Lore</a>
+      <a href="warframes.html" style="color:white; margin:0 15px;">Warframes</a>
+      <a href="Support.HTML" style="color:white; margin:0 15px;">Support</a>
+      <a href="Boo.html" style="color:#555;">Boo!</a>
+    </nav>
+
+    <h1 style="text-align: center;">
+      BOO!
+    </h1>
+    <h2 style="text-align: center;">
+      Did I scare you?
+    </h2>
+    <p style="text-align: center;">
+        why you here?
+    </p>
+    <script>
+  // Fade-out effect on link click yes i use ai for this
+    document.querySelectorAll("nav a").forEach(link => {
+        link.addEventListener("click", function(e) {
+          e.preventDefault();
+            document.body.style.transition = "opacity 0.5s ease";
+            document.body.style.opacity = 0;
+            setTimeout(() => {
+          window.location.href = this.href;
+         }, 500);
+        });
+      });
+    </script>
+    <footer>
+      <p>&copy; 2025 Warframe Hub. All Rights Reserved.</p>
+      <p><a href="Support.HTML">Support</a></p>
+    </footer>
+    </body>
+    </html>
